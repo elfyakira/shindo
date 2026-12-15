@@ -115,7 +115,7 @@
     },
     {
       "date": "2026.12.07",
-      "category": "news",
+      "category": "recruit",
       "title": "市内工業高校の生徒さんがインターンシップに来てくれました",
       "slug": "technical-high-school-internship",
       "applyJobs": ["construction_manager"],
@@ -261,7 +261,7 @@
     },
     {
       "date": "2026.10.20",
-      "category": "news",
+      "category": "recruit",
       "title": "土木作業員ってどんな仕事？仕事内容をご紹介します",
       "slug": "what-is-civil-engineering-worker",
       "applyJobs": ["site_worker"],
@@ -460,7 +460,7 @@
     },
     {
       "date": "2026.09.04",
-      "category": "recruit",
+      "category": "news",
       "title": "社員旅行で明石・神戸・大阪へ行ってきました",
       "slug": "company-trip-akashi-kobe-osaka",
       "description": "7月24日・25日の2日間、希望者参加の社員旅行で明石・神戸・大阪を訪れました。四日市の建設会社・信藤建設の職場の雰囲気や会社の日常をご紹介します。",
