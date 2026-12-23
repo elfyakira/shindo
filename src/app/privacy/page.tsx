@@ -12,7 +12,6 @@ export default function PrivacyPage() {
   const companyName = company.name || "株式会社サンプル";
   const address = locations.headquarters.address || "住所を入力してください";
   const phone = contact.phone || "000-000-0000";
-  const email = contact.email || "info@example.com";
 
   return (
     <>
@@ -80,7 +79,6 @@ export default function PrivacyPage() {
               <p>{companyName}</p>
               <p>{address}</p>
               <p>TEL: {phone}</p>
-              <p>メール: {email}</p>
             </div>
 
             <p className="text-sm text-black mt-10">制定日: {EFFECTIVE_DATE}</p>
